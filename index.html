@@ -1,0 +1,1085 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Plan your outdoor event with live weather forecasts,
+        equipment recommendations, and interactive planning tools.">
+
+    <title>EventReady | Plan Smarter. Celebrate Better.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                Event<span>Ready</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                &#9776;
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#planner">Event Planner</a></li>
+                <li><a href="#weather">Weather</a></li>
+                <li><a href="#checklist">Checklist</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    Your Outdoor Event Starts Here
+                </p>
+
+                <h1>
+                    Plan Smarter.<br>
+                    Celebrate Better.
+                </h1>
+
+                <p class="hero-description">
+                    Take the guesswork out of outdoor event planning
+                    with personalized equipment recommendations,
+                    live weather forecasts, and interactive
+                    planning tools.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#planner" class="btn btn-primary">
+                        Start Planning
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION SECTION -->
+
+        <section class="introduction">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    A Better Way to Plan
+                </p>
+
+                <h2>
+                    Everything You Need for Your Next Event
+                </h2>
+
+                <p class="section-description">
+                    From backyard celebrations to elegant weddings
+                    and corporate gatherings, EventReady helps you
+                    prepare with confidence.
+                </p>
+
+                <div class="feature-grid">
+
+                    <article class="feature-card">
+
+                        <span class="feature-icon"
+                            aria-hidden="true">🌤️</span>
+
+                        <h3>Live Weather Forecasts</h3>
+
+                        <p>
+                            Check weather conditions, rain probability,
+                            and wind forecasts for your event location.
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <span class="feature-icon"
+                            aria-hidden="true">⛺</span>
+
+                        <h3>Equipment Recommendations</h3>
+
+                        <p>
+                            Estimate your tent, table, chair, and
+                            additional equipment needs based on
+                            your event details.
+                        </p>
+
+                    </article>
+
+                    <article class="feature-card">
+
+                        <span class="feature-icon"
+                            aria-hidden="true">📋</span>
+
+                        <h3>Personalized Checklist</h3>
+
+                        <p>
+                            Stay organized, track your progress,
+                            and keep important planning tasks
+                            in one convenient place.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADDITIONAL SECTIONS GO HERE -->
+
+<!-- EVENT PLANNER SECTION -->
+
+<section class="planner" id="planner">
+
+    <div class="container">
+
+        <p class="eyebrow">01 — Event Planner</p>
+
+        <h2>Let's Build Your Event</h2>
+
+        <p class="section-description">
+            Tell us a little about your upcoming event.
+            We'll help you determine what you need
+            to bring your celebration to life.
+        </p>
+
+        <div class="planner-panel">
+
+            <form id="event-form">
+
+                <div class="form-grid">
+
+                    <!-- EVENT TYPE -->
+
+                    <div class="form-group">
+
+                        <label for="event-type">Event Type</label>
+
+                        <select id="event-type" required>
+
+                            <option value="">Select event type</option>
+                            <option value="wedding">Wedding</option>
+                            <option value="birthday">Birthday Party</option>
+                            <option value="graduation">Graduation Party</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="community">Community Event</option>
+                            <option value="reunion">Family Reunion</option>
+                            <option value="other">Other Event</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- GUEST COUNT -->
+
+                    <div class="form-group">
+
+                        <label for="guest-count">
+                            Expected Guest Count
+                        </label>
+
+                        <input
+                            type="number"
+                            id="guest-count"
+                            min="1"
+                            max="1000"
+                            placeholder="Example: 100"
+                            required>
+
+                    </div>
+
+
+                    <!-- EVENT LOCATION -->
+
+                    <div class="form-group">
+
+                        <label for="event-location">
+                            Event Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="event-location"
+placeholder="Example: Greenville, NC"                            required>
+
+                    </div>
+
+
+                    <!-- EVENT DATE -->
+
+                    <div class="form-group">
+
+                        <label for="event-date">Event Date</label>
+
+                        <input
+                            type="date"
+                            id="event-date"
+                            required>
+
+                    </div>
+
+
+                    <!-- SEATING STYLE -->
+
+                    <div class="form-group">
+
+                        <label for="seating-style">
+                            Seating Arrangement
+                        </label>
+
+                        <select id="seating-style" required>
+
+                            <option value="">Select seating style</option>
+
+                            <option value="round">
+                                Round Tables
+                            </option>
+
+                            <option value="banquet">
+                                Rectangular Banquet Tables
+                            </option>
+
+                            <option value="theater">
+                                Theater-Style Seating
+                            </option>
+
+                            <option value="standing">
+                                Standing Reception
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- EVENT START TIME -->
+
+                    <div class="form-group">
+
+                        <label for="event-time">
+                            Event Start Time
+                        </label>
+
+                        <input
+                            type="time"
+                            id="event-time"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ADDITIONAL REQUIREMENTS -->
+
+                <fieldset class="event-options">
+
+                    <legend>Additional Event Requirements</legend>
+
+                    <div class="options-grid">
+
+                        <label class="checkbox-option">
+
+                            <input type="checkbox" id="dance-floor">
+
+                            Dance Floor
+
+                        </label>
+
+                        <label class="checkbox-option">
+
+                            <input type="checkbox" id="food-service">
+
+                            Food or Buffet Service
+
+                        </label>
+
+                        <label class="checkbox-option">
+
+                            <input type="checkbox" id="event-lighting">
+
+                            Event Lighting
+
+                        </label>
+
+                        <label class="checkbox-option">
+
+                            <input type="checkbox" id="restrooms">
+
+                            Portable Restrooms
+
+                        </label>
+
+                        <label class="checkbox-option">
+
+                            <input type="checkbox" id="power">
+
+                            Portable Power
+
+                        </label>
+
+                        <label class="checkbox-option">
+
+                            <input type="checkbox" id="sidewalls">
+
+                            Tent Sidewalls
+
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                    id="generate-btn">
+
+                    Generate My Event Plan
+
+                </button>
+
+                <p id="planner-status" role="status"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WEATHER DASHBOARD SECTION -->
+
+<section class="weather-section" id="weather">
+
+    <div class="container">
+
+        <p class="eyebrow">02 — Live Weather Intelligence</p>
+
+        <h2>Your Event Weather</h2>
+
+        <p class="section-description">
+            Stay ahead of changing weather conditions
+            and prepare for your outdoor celebration.
+        </p>
+
+        <div class="weather-panel">
+
+            <div id="weather-status" role="status">
+
+                <p>
+                    Complete the event planning form to
+                    retrieve your event weather forecast.
+                </p>
+
+            </div>
+
+            <div id="weather-results" hidden>
+
+                <div class="weather-header">
+
+                    <div>
+
+                        <h3 id="weather-location">--</h3>
+
+                        <p id="weather-date">--</p>
+
+                        <p id="weather-temperature"
+                            class="weather-temperature">--</p>
+
+                        <p id="weather-condition">--</p>
+
+                    </div>
+
+                    <span
+                        id="weather-icon"
+                        class="weather-icon"
+                        aria-hidden="true">🌤️</span>
+
+                </div>
+
+                <div class="weather-grid">
+
+                    <article class="weather-metric">
+
+                        <span aria-hidden="true">🌧️</span>
+
+                        <h3>Rain Probability</h3>
+
+                        <p id="rain-probability">--</p>
+
+                    </article>
+
+                    <article class="weather-metric">
+
+                        <span aria-hidden="true">💨</span>
+
+                        <h3>Wind Speed</h3>
+
+                        <p id="wind-speed">--</p>
+
+                    </article>
+
+                    <article class="weather-metric">
+
+                        <span aria-hidden="true">🌬️</span>
+
+                        <h3>Wind Gusts</h3>
+
+                        <p id="wind-gusts">--</p>
+
+                    </article>
+
+                    <article class="weather-metric">
+
+                        <span aria-hidden="true">💧</span>
+
+                        <h3>Humidity</h3>
+
+                        <p id="humidity">--</p>
+
+                    </article>
+
+                </div>
+
+                <div class="weather-advice">
+
+                    <h3>Event Preparation Advice</h3>
+
+                    <ul id="weather-tips"></ul>
+
+                </div>
+
+            </div>
+
+            <p class="api-credit">
+                Weather data provided by
+                <a href="https://open-meteo.com/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Open-Meteo
+                </a>.
+                Forecasts are subject to change.
+                Always monitor official weather alerts.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EQUIPMENT RECOMMENDATION SECTION -->
+
+<section class="equipment-section" id="equipment">
+
+    <div class="container">
+
+        <p class="eyebrow">03 — Equipment Planning</p>
+
+        <h2>Your Recommended Equipment</h2>
+
+        <p class="section-description">
+            Personalized equipment estimates based on
+            your guest count, seating arrangement,
+            and event requirements.
+        </p>
+
+        <div id="equipment-status" role="status">
+
+            <p>
+                Generate your event plan to receive
+                personalized equipment recommendations.
+            </p>
+
+        </div>
+
+        <div id="equipment-results" hidden>
+
+            <div class="event-summary">
+
+                <h3>Your Event Summary</h3>
+
+                <p id="event-summary-text"></p>
+
+            </div>
+
+            <div class="equipment-grid">
+
+                <article class="equipment-card">
+
+                    <span class="equipment-icon"
+                        aria-hidden="true">⛺</span>
+
+                    <h3>Recommended Tent</h3>
+
+                    <p class="equipment-value"
+                        id="recommended-tent">--</p>
+
+                    <p>Estimated tent size</p>
+
+                </article>
+
+
+                <article class="equipment-card">
+
+                    <span class="equipment-icon"
+                        aria-hidden="true">🪑</span>
+
+                    <h3>Guest Chairs</h3>
+
+                    <p class="equipment-value"
+                        id="recommended-chairs">--</p>
+
+                    <p>Estimated seating quantity</p>
+
+                </article>
+
+
+                <article class="equipment-card">
+
+                    <span class="equipment-icon"
+                        aria-hidden="true">🍽️</span>
+
+                    <h3>Guest Tables</h3>
+
+                    <p class="equipment-value"
+                        id="recommended-tables">--</p>
+
+                    <p>Based on seating arrangement</p>
+
+                </article>
+
+
+                <article class="equipment-card">
+
+                    <span class="equipment-icon"
+                        aria-hidden="true">📏</span>
+
+                    <h3>Required Space</h3>
+
+                    <p class="equipment-value"
+                        id="required-space">--</p>
+
+                    <p>Estimated covered floor area</p>
+
+                </article>
+
+
+                <article class="equipment-card">
+
+                    <span class="equipment-icon"
+                        aria-hidden="true">🍴</span>
+
+                    <h3>Service Tables</h3>
+
+                    <p class="equipment-value"
+                        id="service-tables">--</p>
+
+                    <p>Food, gifts, and event supplies</p>
+
+                </article>
+
+
+                <article class="equipment-card">
+
+                    <span class="equipment-icon"
+                        aria-hidden="true">🎵</span>
+
+                    <h3>Dance Floor</h3>
+
+                    <p class="equipment-value"
+                        id="recommended-dance-floor">--</p>
+
+                    <p>Estimated dance floor size</p>
+
+                </article>
+
+            </div>
+
+
+            <div class="additional-equipment">
+
+                <h3>Additional Event Essentials</h3>
+
+                <ul id="additional-equipment-list"></ul>
+
+            </div>
+
+
+            <div class="equipment-disclaimer">
+
+                <h3>Important Planning Information</h3>
+
+                <p>
+                    Equipment recommendations are preliminary
+                    estimates only. Actual requirements depend
+                    on site conditions, equipment specifications,
+                    accessibility, local regulations, and the
+                    final event layout.
+                </p>
+
+                <p>
+                    Consult a qualified event rental professional
+                    before reserving equipment. Weather forecasts
+                    do not determine whether a tent is safe to use.
+                </p>
+
+            </div>
+
+            <button
+                type="button"
+                class="btn btn-primary"
+                id="print-plan-btn">
+
+                Print My Event Plan
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EVENT CHECKLIST SECTION -->
+
+<section class="checklist-section" id="checklist">
+
+    <div class="container">
+
+        <p class="eyebrow">04 — Stay Organized</p>
+
+        <h2>Your Event Planning Checklist</h2>
+
+        <p class="section-description">
+            Stay on track and make sure no important
+            details are overlooked before your big day.
+        </p>
+
+        <div class="checklist-panel">
+
+            <div class="progress-header">
+
+                <h3>Planning Progress</h3>
+
+                <span id="progress-percentage">0%</span>
+
+            </div>
+
+            <progress
+                id="checklist-progress"
+                class="progress-bar"
+                value="0"
+                max="100"
+                aria-label="Event planning progress">
+            </progress>
+
+            <p id="progress-text" role="status">
+                0 of 12 tasks completed
+            </p>
+
+            <div class="checklist-items" id="checklist-items">
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-1">
+                    Confirm event date and location
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-2">
+                    Finalize guest count
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-3">
+                    Establish event budget
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-4">
+                    Reserve tents, tables, and chairs
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-5">
+                    Confirm catering and beverage arrangements
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-6">
+                    Arrange lighting and electrical power
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-7">
+                    Arrange restroom accommodations
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-8">
+                    Confirm entertainment and music
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-9">
+                    Verify permits and utility marking requirements
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-10">
+                    Coordinate vendor delivery and setup times
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-11">
+                    Review weather and emergency contingency plans
+                </label>
+
+                <label class="checklist-item">
+                    <input type="checkbox" id="task-12">
+                    Complete final event walkthrough
+                </label>
+
+            </div>
+
+            <div class="checklist-actions">
+
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="save-checklist-btn">
+
+                    Save My Progress
+
+                </button>
+
+                <button
+                    type="button"
+                    class="btn btn-secondary"
+                    id="reset-checklist-btn">
+
+                    Reset Checklist
+
+                </button>
+
+            </div>
+
+            <p id="checklist-status" role="status"></p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about-section" id="about">
+
+    <div class="container">
+
+        <p class="eyebrow">Our Mission</p>
+
+        <h2>About EventReady</h2>
+
+        <p class="section-description">
+            Better preparation. Less stress.
+            More unforgettable moments.
+        </p>
+
+        <div class="about-content">
+
+            <p>
+                Planning an outdoor event involves more than
+                choosing a date and inviting guests.
+                Weather conditions, equipment requirements,
+                logistics, and countless small details can
+                make the planning process overwhelming.
+            </p>
+
+            <p>
+                EventReady was created to simplify that process
+                by bringing essential event planning tools
+                together in one convenient platform.
+            </p>
+
+            <p>
+                Our mission is to empower individuals,
+                professional event planners, and organizations
+                with practical information that helps them
+                make more informed planning decisions.
+            </p>
+
+            <p>
+                Whether you are planning an intimate backyard
+                celebration, an elegant wedding, or a large
+                corporate gathering, EventReady helps you
+                take the first step toward a successful event.
+            </p>
+
+        </div>
+
+        <a href="#planner" class="btn btn-primary">
+            Start Planning Your Event
+        </a>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section" id="contact">
+
+    <div class="container">
+
+        <p class="eyebrow">Get In Touch</p>
+
+        <h2>How Can We Help?</h2>
+
+        <p class="section-description">
+            Have a question, suggestion, or feedback
+            about EventReady? We'd love to hear from you.
+        </p>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <h3>Let's Connect</h3>
+
+                <p>
+                    We're passionate about making outdoor
+                    event planning easier and more accessible.
+                </p>
+
+                <h3>General Inquiries</h3>
+
+                <p>
+                    Questions about our planning tools,
+                    equipment estimates, or weather features?
+                    Use the contact form to share your feedback.
+                </p>
+
+                <h3>Planning Resources</h3>
+
+                <p>
+                    For official weather information and
+                    emergency preparedness resources, visit:
+                </p>
+
+                <ul class="resource-links">
+
+                    <li>
+                        <a href="https://www.weather.gov/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            National Weather Service
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.ready.gov/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Ready.gov
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://call811.com/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Call 811 Before You Dig
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="contact-panel">
+
+                <h3>Send Us a Message</h3>
+
+                <form id="contact-form">
+
+                    <div class="form-group">
+
+                        <label for="contact-name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contact-name"
+                            placeholder="Your full name"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contact-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contact-email"
+                            placeholder="Your email address"
+                            required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contact-subject">
+                            Subject
+                        </label>
+
+                        <select id="contact-subject" required>
+
+                            <option value="">
+                                Select a subject
+                            </option>
+
+                            <option value="general">
+                                General Inquiry
+                            </option>
+
+                            <option value="feedback">
+                                Website Feedback
+                            </option>
+
+                            <option value="technical">
+                                Technical Support
+                            </option>
+
+                            <option value="suggestion">
+                                Feature Suggestion
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="contact-message">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="contact-message"
+                            rows="5"
+                            placeholder="How can we help?"
+                            required></textarea>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+
+                        Send Message
+
+                    </button>
+
+                    <p id="contact-status" role="status"></p>
+
+                    <p class="form-disclaimer">
+                        This is a demonstration contact form.
+                        Messages are not transmitted to a server.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <a href="#home" class="logo">
+                Event<span>Ready</span>
+            </a>
+
+            <p>Plan Smarter. Celebrate Better.</p>
+
+            <p>
+                &copy; 2026 EventReady. All rights reserved.
+            </p>
+
+            <p class="footer-disclaimer">
+                EventReady provides preliminary planning estimates.
+                Always consult qualified event professionals
+                and official weather advisories.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
